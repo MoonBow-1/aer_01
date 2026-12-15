@@ -107,7 +107,7 @@
               <directoryIncluded>false</directoryIncluded>
               <sources>
                 <source>
-                  <location>../src/main/resources/srv-rlp_11.conf</location>
+                  <location>../src/main/resources/srv-aer_01.conf</location>
                 </source>
               </sources>
             </mapping>
